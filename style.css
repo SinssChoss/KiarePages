@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(106, 90, 205, 0.2);
+    max-width: 600px; /* Aumentado para las fotos grandes */
+    width: 100%;
+    animation: slideUp 1.2s ease-out;
+}
+
+h1 {
+    color: #6c5ce7;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.corazon {
+    font-size: 80px;
+    color: #a29bfe;
+    cursor: pointer;
+    display: inline-block;
+    filter: drop-shadow(0 0 15px rgba(162, 155, 254, 0.6));
+    animation: latido 1.2s infinite alternate ease-in-out;
+}
+
+.mensaje p {
+    font-size: 1.2rem;
+    color: #333;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+/* Galería Ajustada */
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px 0;
+    flex-wrap: wrap; /* Para que se vea bien en móviles */
+}
+
+.foto-marco {
+    width: 150px; /* Tamaño aumentado */
+    height: 150px; /* Tamaño aumentado */
+    border-radius: 20px;
+    border: 5px solid #ffffff;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(106, 90, 205, 0.3);
+    transition: all 0.4s ease;
+}
+
+.foto-marco:hover {
+    transform: scale(1.15) rotate(-3deg);
+    box-shadow: 0 12px 25px rgba(106, 90, 205, 0.5);
+}
+
+.foto-marco img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#btnMusica {
+    background: rgba(106, 90, 205, 0.2);
+    border: 2px solid #6c5ce7;
+    color: #6c5ce7;
+    padding: 15px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+@keyframes latido {
+    from { transform: scale(1); }
+    to { transform: scale(1.1); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.footer {
+    margin-top: 30px;
+    font-size: 0.85rem;
+    color: #6a5acd;
+    font-weight: bold;
+}

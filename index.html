@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Persona Favorita</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>Hola, Kiare</h1>
+        
+        <div class="corazon" onclick="toggleMusica()">❤</div>
+        
+        <div class="mensaje">
+            <p>"Haces mis días grises más felices, gracias mi niña"</p>
+        </div>
+
+        <div class="galeria">
+            <div class="foto-marco">
+                <img src="fotos/PICA.jpeg" alt="Momento 1">
+            </div>
+            <div class="foto-marco">
+                <img src="fotos/PICA2.jpeg" alt="Momento 2">
+            </div>
+            <div class="foto-marco">
+                <img src="fotos/PICA3.jpeg" alt="Momento 3">
+            </div>
+        </div>
+
+        <div class="control-musica">
+            <audio id="musicaFondo" loop>
+                <source src="musica/444REMIX.mp3" type="audio/mpeg">
+            </audio>
+            <button onclick="toggleMusica()" id="btnMusica">🎵 Reproducir Magia</button>
+        </div>
+
+        <div class="footer">Diseñado por Kevin para ti bb!</div>
+    </div>
+
+    <script>
+        function toggleMusica() {
+            var audio = document.getElementById("musicaFondo");
+            var btn = document.getElementById("btnMusica");
+            if (audio.paused) {
+                audio.play();
+                btn.innerHTML = "⏸ Pausar Música";
+                btn.style.background = "#6c5ce7";
+                btn.style.color = "white";
+            } else {
+                audio.pause();
+                btn.innerHTML = "🎵 Reproducir Magia";
+                btn.style.background = "rgba(106, 90, 205, 0.2)";
+                btn.style.color = "#6c5ce7";
+            }
+        }
+    </script>
+</body>
+</html>
